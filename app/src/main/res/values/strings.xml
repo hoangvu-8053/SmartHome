@@ -1,0 +1,200 @@
+<resources>
+    <string name="app_name">Ứng dụng nhà thông minh</string>
+    <string name="navigation_drawer_open">Mở menu điều hướng</string>
+    <string name="navigation_drawer_close">Đóng menu điều hướng</string>
+    <string name="nav_header_title">Nhà thông minh</string>
+    <string name="nav_header_subtitle">Hệ thống điều khiển tự động</string>
+    <string name="nav_header_desc">Navigation header</string>
+    <string name="action_settings">Cài đặt</string>
+
+    <!-- Menu -->
+    <string name="menu_dashboard">Bảng điều khiển</string>
+    <string name="menu_device_control">Điều khiển thiết bị</string>
+    <string name="menu_device_management">Quản lý thiết bị</string>
+    <string name="menu_camera">Camera quan sát</string>
+    <string name="menu_alerts">Cảnh báo</string>
+    <string name="menu_chat">Chat với Ahome</string>
+    <string name="menu_settings">Cài đặt</string>
+    <string name="menu_change_password">Đổi mật khẩu</string>
+    <string name="menu_logout">Đăng xuất</string>
+
+    <!-- Welcome Screen -->
+    <string name="welcome_title">Welcome</string>
+    <string name="welcome_subtitle">Welcome to ahome!</string>
+    
+    <!-- Rooms -->
+    <string name="room_living_room">Phòng khách</string>
+    <string name="room_bedroom">Phòng ngủ</string>
+    <string name="room_kitchen">Nhà bếp</string>
+    <string name="room_bathroom">Phòng tắm</string>
+    <string name="room_office">Phòng làm việc</string>
+    
+    <!-- Controls -->
+    <string name="control_lights">Đèn</string>
+    <string name="control_thermostat">Nhiệt độ</string>
+    <string name="control_security">An ninh</string>
+    <string name="control_camera">Camera</string>
+    
+    <!-- Room View -->
+    <string name="room_view_title">Room View</string>
+    <string name="device_main_lights">Đèn chính</string>
+    <string name="device_lamp">Đèn bàn</string>
+    <string name="device_curtains">Rèm cửa</string>
+    <string name="device_slider">Điều chỉnh</string>
+    <string name="device_temperature">Nhiệt độ</string>
+    <string name="device_air_quality">Chất lượng không khí</string>
+    <string name="air_quality_good">Tốt</string>
+    <string name="air_quality_fair">Trung bình</string>
+    <string name="air_quality_poor">Kém</string>
+    
+    <!-- Security -->
+    <string name="security_title">An ninh</string>
+    <string name="lock_all_doors">Khóa tất cả cửa</string>
+    <string name="unlock_all_doors">Mở khóa tất cả cửa</string>
+    <string name="live_camera">Camera trực tiếp</string>
+    <string name="view_camera">Xem</string>
+    
+    <!-- Settings -->
+    <string name="settings_title">Cài đặt</string>
+    <string name="settings_ai">Cài đặt AI</string>
+    <string name="font_size">Cỡ chữ</string>
+    <string name="voice_assistant">Trợ lý giọng nói</string>
+    <string name="font_size_small">Nhỏ</string>
+    <string name="font_size_medium">Vừa</string>
+    <string name="font_size_large">Lớn</string>
+    <string name="font_size_extra_large">Rất lớn</string>
+    
+    <!-- Common -->
+    <string name="on">Bật</string>
+    <string name="off">Tắt</string>
+    <string name="save">Lưu</string>
+    <string name="cancel">Hủy</string>
+    <string name="ok">OK</string>
+    <string name="yes">Có</string>
+    <string name="no">Không</string>
+    
+    <!-- Status -->
+    <string name="device_on">Đang bật</string>
+    <string name="device_off">Đang tắt</string>
+    <string name="device_count">Thiết bị đang bật: %1$d</string>
+    <string name="total_power">Tổng công suất: %1$.1f W</string>
+    
+    <!-- Bottom Navigation -->
+    <string name="nav_home">Trang chủ</string>
+    <string name="nav_grid">Lưới</string>
+    <string name="nav_light">Đèn</string>
+    <string name="nav_person">Cá nhân</string>
+    <string name="nav_tools">Công cụ</string>
+    <string name="nav_notifications">Thông báo</string>
+    
+    <!-- Device Control -->
+    <string name="device_control_title">Điều khiển thiết bị</string>
+    <string name="device_control_subtitle">Bật/tắt và điều chỉnh thiết bị</string>
+    <string name="schedule_timer">Hẹn giờ</string>
+    <string name="schedule_time_format">Hẹn giờ: %1$s</string>
+    <string name="time_remaining">Còn lại: %1$s</string>
+    <string name="device_name">Tên thiết bị</string>
+    <string name="device_location">Vị trí</string>
+    <string name="device_status">Trạng thái</string>
+    <string name="device_pin">Pin: %1$d</string>
+    <string name="device_power">%1$dW</string>
+    <string name="edit">Sửa</string>
+    <string name="delete">Xóa</string>
+    
+    <!-- Schedule Dialog -->
+    <string name="schedule_dialog_title">Chọn thời gian hẹn giờ</string>
+    <string name="hour">Giờ</string>
+    <string name="minute">Phút</string>
+    <string name="second">Giây</string>
+    <string name="schedule_action_title">Hành động khi đến giờ:</string>
+    <string name="schedule_turn_on">Bật thiết bị</string>
+    <string name="schedule_turn_off">Tắt thiết bị</string>
+    <string name="schedule_scheduled">Đã hẹn giờ</string>
+    
+    <!-- Settings -->
+    <string name="settings_account_management">Quản lý tài khoản và ứng dụng</string>
+    <string name="settings_personal_info">Thông tin cá nhân</string>
+    <string name="settings_username">Tên người dùng</string>
+    <string name="settings_email_placeholder">email@example.com</string>
+    <string name="settings_change_avatar">Thay đổi ảnh đại diện</string>
+    <string name="settings_appearance">Giao diện</string>
+    <string name="settings_dark_mode">Chế độ tối</string>
+    <string name="settings_dark_mode_description">Bật/tắt giao diện tối</string>
+    <string name="settings_language">Ngôn ngữ</string>
+    <string name="settings_language_vietnamese">Tiếng Việt</string>
+    <string name="settings_account">Tài khoản</string>
+    <string name="settings_change_password">Đổi mật khẩu</string>
+    <string name="settings_logout">Đăng xuất</string>
+    <string name="settings_gemini_api_key">Gemini API Key</string>
+    <string name="settings_gemini_not_configured">Chưa cấu hình</string>
+    <string name="settings_app_info">Thông tin ứng dụng</string>
+    <string name="settings_app_name">Ứng dụng Nhà Thông Minh</string>
+    <string name="settings_app_version">Phiên bản 1.0</string>
+    
+    <!-- Device Management -->
+    <string name="device_management_subtitle">Thêm, sửa và xóa thiết bị</string>
+    
+    <!-- Chat -->
+    <string name="chat_title">Chat với Ahome</string>
+    <string name="chat_subtitle">Trợ lý thông minh quản lý nhà</string>
+    <string name="chat_message_placeholder">Tin nhắn</string>
+    
+    <!-- Security -->
+    <string name="security_subtitle">Bảo mật và an ninh nhà</string>
+    
+    <!-- Alerts -->
+    <string name="alerts_title">Cảnh báo sự cố</string>
+    <string name="alerts_subtitle">Theo dõi và xử lý cảnh báo</string>
+    <string name="alerts_no_alerts">Không có cảnh báo nào</string>
+    <string name="alerts_test_fire">Test: Cháy</string>
+    <string name="alerts_test_short">Test: Chập</string>
+    <string name="alerts_test_overload">Test: Quá tải</string>
+    <string name="alert_title">Cảnh báo</string>
+    <string name="alert_device">Thiết bị</string>
+    <string name="alert_severity">Mức độ: Nghiêm trọng</string>
+    <string name="alert_time">Thời gian</string>
+    <string name="alert_processed">Đã xử lý</string>
+    <string name="alert_mark_processed">Đánh dấu đã xử lý</string>
+    
+    <!-- Dashboard -->
+    <string name="dashboard_title">Sơ đồ khối thiết bị</string>
+    <string name="dashboard_subtitle">Tổng quan hệ thống</string>
+    
+    <!-- Camera -->
+    <string name="camera_view_live">Xem trực tiếp camera an ninh</string>
+    <string name="camera_active">Camera đang hoạt động</string>
+    <string name="camera_refresh">Làm mới</string>
+    <string name="camera_live">LIVE</string>
+    
+    <!-- Login/Register -->
+    <string name="login_title">Đăng nhập aHome</string>
+    <string name="login_welcome">Welcome!</string>
+    <string name="login_forgot_password">Quên mật khẩu?</string>
+    <string name="login_button">Đăng nhập</string>
+    <string name="login_social">Social login</string>
+    <string name="login_no_account">Chưa có tài khoản? </string>
+    <string name="login_register_now">Đăng ký ngay</string>
+    <string name="register_title">Đăng ký Tài khoản</string>
+    <string name="register_button">Đăng ký</string>
+    <string name="register_have_account">Đã có tài khoản? </string>
+    <string name="register_login">Đăng nhập</string>
+    <string name="forgot_password_title">Quên mật khẩu</string>
+    <string name="forgot_password_description">Nhập email của bạn để nhận mật khẩu mới</string>
+    <string name="forgot_password_send">Gửi mật khẩu mới</string>
+    <string name="forgot_password_back">Quay lại đăng nhập</string>
+    <string name="change_password_title">Đổi mật khẩu</string>
+    
+    <!-- Device Types -->
+    <string name="device_type_light">LIGHT</string>
+    <string name="device_type_ac">AC</string>
+    <string name="device_type_fan">FAN</string>
+    
+    <!-- Dialog -->
+    <string name="device_type">Loại thiết bị</string>
+    <string name="device_location_label">Vị trí</string>
+    <string name="device_arduino_pin">Pin Arduino (4-13)</string>
+    
+    <!-- Other -->
+    <string name="fab_content_description">Thực hiện hành động</string>
+    <string name="image_view_item_transform_content_description">Hình ảnh thiết bị</string>
+</resources>

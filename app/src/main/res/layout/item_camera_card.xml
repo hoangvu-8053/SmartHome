@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="16dp"
+    app:cardCornerRadius="12dp"
+    app:cardElevation="4dp">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- Camera Image -->
+        <ImageView
+            android:id="@+id/imageCamera"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:scaleType="centerCrop"
+            android:background="@color/divider"
+            android:src="@android:drawable/ic_menu_camera"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <!-- LIVE Badge -->
+        <TextView
+            android:id="@+id/textLive"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/camera_live"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            android:textColor="@color/white"
+            android:background="@color/primary_red"
+            android:paddingHorizontal="8dp"
+            android:paddingVertical="4dp"
+            android:layout_margin="12dp"
+            app:layout_constraintTop_toTopOf="@+id/imageCamera"
+            app:layout_constraintStart_toStartOf="@+id/imageCamera" />
+
+        <!-- Camera Icon Overlay -->
+        <ImageView
+            android:id="@+id/imageCameraIcon"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:src="@android:drawable/ic_menu_camera"
+            android:tint="@color/white"
+            android:background="#80000000"
+            android:padding="6dp"
+            android:layout_margin="12dp"
+            app:layout_constraintTop_toTopOf="@+id/imageCamera"
+            app:layout_constraintEnd_toEndOf="@+id/imageCamera" />
+
+        <!-- View Button -->
+        <Button
+            android:id="@+id/buttonView"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/view_camera"
+            android:textAllCaps="false"
+            android:layout_margin="16dp"
+            app:layout_constraintTop_toBottomOf="@+id/imageCamera"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.cardview.widget.CardView>
+
+
+

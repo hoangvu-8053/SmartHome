@@ -1,0 +1,201 @@
+<resources>
+    <string name="app_name">Smart Home App</string>
+    <string name="navigation_drawer_open">Open navigation menu</string>
+    <string name="navigation_drawer_close">Close navigation menu</string>
+    <string name="nav_header_title">Smart Home</string>
+    <string name="nav_header_subtitle">Automated control system</string>
+    <string name="nav_header_desc">Navigation header</string>
+    <string name="action_settings">Settings</string>
+
+    <!-- Menu -->
+    <string name="menu_dashboard">Dashboard</string>
+    <string name="menu_device_control">Device Control</string>
+    <string name="menu_device_management">Device Management</string>
+    <string name="menu_camera">Camera</string>
+    <string name="menu_alerts">Alerts</string>
+    <string name="menu_chat">Chat with Ahome</string>
+    <string name="menu_settings">Settings</string>
+    <string name="menu_change_password">Change Password</string>
+    <string name="menu_logout">Logout</string>
+
+    <!-- Welcome Screen -->
+    <string name="welcome_title">Welcome</string>
+    <string name="welcome_subtitle">Welcome to ahome!</string>
+    
+    <!-- Rooms -->
+    <string name="room_living_room">Living Room</string>
+    <string name="room_bedroom">Bedroom</string>
+    <string name="room_kitchen">Kitchen</string>
+    <string name="room_bathroom">Bathroom</string>
+    <string name="room_office">Office</string>
+    
+    <!-- Controls -->
+    <string name="control_lights">Lights</string>
+    <string name="control_thermostat">Thermostat</string>
+    <string name="control_security">Security</string>
+    <string name="control_camera">Camera</string>
+    
+    <!-- Room View -->
+    <string name="room_view_title">Room View</string>
+    <string name="device_main_lights">Main Lights</string>
+    <string name="device_lamp">Lamp</string>
+    <string name="device_curtains">Curtains</string>
+    <string name="device_slider">Slider</string>
+    <string name="device_temperature">Temperature</string>
+    <string name="device_air_quality">Air Quality</string>
+    <string name="air_quality_good">Good</string>
+    <string name="air_quality_fair">Fair</string>
+    <string name="air_quality_poor">Poor</string>
+    
+    <!-- Security -->
+    <string name="security_title">Security</string>
+    <string name="lock_all_doors">Lock All Doors</string>
+    <string name="unlock_all_doors">Unlock All Doors</string>
+    <string name="live_camera">Live Camera</string>
+    <string name="view_camera">View</string>
+    
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_ai">AI Settings</string>
+    <string name="font_size">Font Size</string>
+    <string name="voice_assistant">Voice Assistant</string>
+    <string name="font_size_small">Small</string>
+    <string name="font_size_medium">Medium</string>
+    <string name="font_size_large">Large</string>
+    <string name="font_size_extra_large">Extra Large</string>
+    
+    <!-- Common -->
+    <string name="on">On</string>
+    <string name="off">Off</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="ok">OK</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    
+    <!-- Status -->
+    <string name="device_on">On</string>
+    <string name="device_off">Off</string>
+    <string name="device_count">Devices on: %1$d</string>
+    <string name="total_power">Total power: %1$.1f W</string>
+    
+    <!-- Bottom Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_grid">Grid</string>
+    <string name="nav_light">Light</string>
+    <string name="nav_person">Person</string>
+    <string name="nav_tools">Tools</string>
+    <string name="nav_notifications">Notifications</string>
+    
+    <!-- Device Control -->
+    <string name="device_control_title">Device Control</string>
+    <string name="device_control_subtitle">Turn on/off and adjust devices</string>
+    <string name="schedule_timer">Schedule</string>
+    <string name="schedule_time_format">Schedule: %1$s</string>
+    <string name="time_remaining">Remaining: %1$s</string>
+    <string name="device_name">Device Name</string>
+    <string name="device_location">Location</string>
+    <string name="device_status">Status</string>
+    <string name="device_pin">Pin: %1$d</string>
+    <string name="device_power">%1$dW</string>
+    <string name="edit">Edit</string>
+    <string name="delete">Delete</string>
+    
+    <!-- Schedule Dialog -->
+    <string name="schedule_dialog_title">Select Schedule Time</string>
+    <string name="hour">Hour</string>
+    <string name="minute">Minute</string>
+    <string name="second">Second</string>
+    <string name="schedule_action_title">Action when time comes:</string>
+    <string name="schedule_turn_on">Turn on device</string>
+    <string name="schedule_turn_off">Turn off device</string>
+    <string name="schedule_scheduled">Scheduled</string>
+    
+    <!-- Settings -->
+    <string name="settings_account_management">Manage account and app</string>
+    <string name="settings_personal_info">Personal Information</string>
+    <string name="settings_username">Username</string>
+    <string name="settings_email_placeholder">email@example.com</string>
+    <string name="settings_change_avatar">Change Avatar</string>
+    <string name="settings_appearance">Appearance</string>
+    <string name="settings_dark_mode">Dark Mode</string>
+    <string name="settings_dark_mode_description">Turn dark interface on/off</string>
+    <string name="settings_language">Language</string>
+    <string name="settings_language_vietnamese">Vietnamese</string>
+    <string name="settings_account">Account</string>
+    <string name="settings_change_password">Change Password</string>
+    <string name="settings_logout">Logout</string>
+    <string name="settings_gemini_api_key">Gemini API Key</string>
+    <string name="settings_gemini_not_configured">Not configured</string>
+    <string name="settings_app_info">App Information</string>
+    <string name="settings_app_name">Smart Home App</string>
+    <string name="settings_app_version">Version 1.0</string>
+    
+    <!-- Device Management -->
+    <string name="device_management_subtitle">Add, edit and delete devices</string>
+    
+    <!-- Chat -->
+    <string name="chat_title">Chat with Ahome</string>
+    <string name="chat_subtitle">Smart home management assistant</string>
+    <string name="chat_message_placeholder">Message</string>
+    
+    <!-- Security -->
+    <string name="security_subtitle">Home security and safety</string>
+    
+    <!-- Alerts -->
+    <string name="alerts_title">Alerts</string>
+    <string name="alerts_subtitle">Monitor and handle alerts</string>
+    <string name="alerts_no_alerts">No alerts</string>
+    <string name="alerts_test_fire">Test: Fire</string>
+    <string name="alerts_test_short">Test: Short Circuit</string>
+    <string name="alerts_test_overload">Test: Overload</string>
+    <string name="alert_title">Alert</string>
+    <string name="alert_device">Device</string>
+    <string name="alert_severity">Severity: Critical</string>
+    <string name="alert_time">Time</string>
+    <string name="alert_processed">Processed</string>
+    <string name="alert_mark_processed">Mark as processed</string>
+    
+    <!-- Dashboard -->
+    <string name="dashboard_title">Device Block Diagram</string>
+    <string name="dashboard_subtitle">System Overview</string>
+    
+    <!-- Camera -->
+    <string name="camera_view_live">View live security camera</string>
+    <string name="camera_active">Camera is active</string>
+    <string name="camera_refresh">Refresh</string>
+    <string name="camera_live">LIVE</string>
+    
+    <!-- Login/Register -->
+    <string name="login_title">Login to aHome</string>
+    <string name="login_welcome">Welcome!</string>
+    <string name="login_forgot_password">Forgot password?</string>
+    <string name="login_button">Login</string>
+    <string name="login_social">Social login</string>
+    <string name="login_no_account">Don\'t have an account? </string>
+    <string name="login_register_now">Register now</string>
+    <string name="register_title">Create Account</string>
+    <string name="register_button">Register</string>
+    <string name="register_have_account">Already have an account? </string>
+    <string name="register_login">Login</string>
+    <string name="forgot_password_title">Forgot Password</string>
+    <string name="forgot_password_description">Enter your email to receive a new password</string>
+    <string name="forgot_password_send">Send new password</string>
+    <string name="forgot_password_back">Back to login</string>
+    <string name="change_password_title">Change Password</string>
+    
+    <!-- Device Types -->
+    <string name="device_type_light">LIGHT</string>
+    <string name="device_type_ac">AC</string>
+    <string name="device_type_fan">FAN</string>
+    
+    <!-- Dialog -->
+    <string name="device_type">Device Type</string>
+    <string name="device_location_label">Location</string>
+    <string name="device_arduino_pin">Arduino Pin (4-13)</string>
+    
+    <!-- Other -->
+    <string name="fab_content_description">Perform action</string>
+    <string name="image_view_item_transform_content_description">Device image</string>
+</resources>
+

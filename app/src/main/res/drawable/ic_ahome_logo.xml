@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    
+    <!-- Outer ring background (green circle) -->
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M60,10 A50,50 0 1,1 60,110 A50,50 0 1,1 60,10 Z"/>
+    
+    <!-- Blue house -->
+    <path
+        android:fillColor="#2196F3"
+        android:pathData="M60,30 L40,45 L40,75 L80,75 L80,45 Z"/>
+    
+    <!-- House roof left -->
+    <path
+        android:fillColor="#1976D2"
+        android:pathData="M60,20 L30,40 L30,45 L40,45 L60,30 Z"/>
+    
+    <!-- House roof right -->
+    <path
+        android:fillColor="#1976D2"
+        android:pathData="M60,20 L90,40 L90,45 L80,45 L60,30 Z"/>
+    
+    <!-- White Wi-Fi symbol - inner arc -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M60,50 Q55,55 55,60 Q55,65 60,65 Q65,65 65,60 Q65,55 60,50 Z"/>
+    
+    <!-- White Wi-Fi symbol - middle arc -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2"
+        android:pathData="M60,45 Q50,50 50,60 Q50,70 60,70 Q70,70 70,60 Q70,50 60,45 Z"/>
+    
+    <!-- White Wi-Fi symbol - outer arc -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2"
+        android:pathData="M60,40 Q45,45 45,60 Q45,75 60,75 Q75,75 75,60 Q75,45 60,40 Z"/>
+    
+    <!-- Device icons around (small circles) -->
+    <!-- Thermometer (top-left) -->
+    <path
+        android:fillColor="#FF9800"
+        android:pathData="M30,30 A4,4 0 1,1 30,38 A4,4 0 1,1 30,30 Z"/>
+    
+    <!-- Light bulb (top-right) -->
+    <path
+        android:fillColor="#FFC107"
+        android:pathData="M90,30 A4,4 0 1,1 90,38 A4,4 0 1,1 90,30 Z"/>
+    
+    <!-- Padlock (left) -->
+    <path
+        android:fillColor="#2196F3"
+        android:pathData="M20,60 A4,4 0 1,1 20,68 A4,4 0 1,1 20,60 Z"/>
+    
+    <!-- Camera (right) -->
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M100,60 A4,4 0 1,1 100,68 A4,4 0 1,1 100,60 Z"/>
+    
+    <!-- Plug (bottom-left) -->
+    <path
+        android:fillColor="#FF9800"
+        android:pathData="M30,90 A4,4 0 1,1 30,98 A4,4 0 1,1 30,90 Z"/>
+    
+    <!-- Bed (bottom-right) -->
+    <path
+        android:fillColor="#2196F3"
+        android:pathData="M90,90 A4,4 0 1,1 90,98 A4,4 0 1,1 90,90 Z"/>
+    
+    <!-- Door (top) -->
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M60,20 A4,4 0 1,1 60,28 A4,4 0 1,1 60,20 Z"/>
+    
+    <!-- Speaker (bottom) -->
+    <path
+        android:fillColor="#FF9800"
+        android:pathData="M60,100 A4,4 0 1,1 60,108 A4,4 0 1,1 60,100 Z"/>
+</vector>

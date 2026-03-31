@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mobile_navigation"
+    app:startDestination="@+id/nav_dashboard">
+
+    <fragment
+        android:id="@+id/nav_dashboard"
+        android:name="com.example.ngdngnhthngminh.ui.welcome.WelcomeDashboardFragment"
+        android:label="@string/menu_dashboard"
+        tools:layout="@layout/fragment_welcome_dashboard" />
+    
+    <fragment
+        android:id="@+id/nav_room_view"
+        android:name="com.example.ngdngnhthngminh.ui.room.RoomViewFragment"
+        android:label="@string/room_view_title"
+        tools:layout="@layout/fragment_room_view">
+        <argument
+            android:name="roomType"
+            app:argType="string"
+            android:defaultValue="Living Room" />
+    </fragment>
+    
+    <fragment
+        android:id="@+id/nav_security"
+        android:name="com.example.ngdngnhthngminh.ui.security.SecurityFragment"
+        android:label="@string/security_title"
+        tools:layout="@layout/fragment_security" />
+
+    <fragment
+        android:id="@+id/nav_device_control"
+        android:name="com.example.ngdngnhthngminh.ui.devicecontrol.DeviceControlFragment"
+        android:label="@string/menu_device_control"
+        tools:layout="@layout/fragment_device_control" />
+
+    <fragment
+        android:id="@+id/nav_camera"
+        android:name="com.example.ngdngnhthngminh.ui.camera.CameraFragment"
+        android:label="@string/menu_camera"
+        tools:layout="@layout/fragment_camera" />
+
+    <fragment
+        android:id="@+id/nav_alerts"
+        android:name="com.example.ngdngnhthngminh.ui.alerts.AlertsFragment"
+        android:label="@string/menu_alerts"
+        tools:layout="@layout/fragment_alerts" />
+
+    <fragment
+        android:id="@+id/nav_chat"
+        android:name="com.example.ngdngnhthngminh.ui.chat.ChatFragment"
+        android:label="@string/menu_chat"
+        tools:layout="@layout/fragment_chat" />
+
+    <fragment
+        android:id="@+id/nav_settings"
+        android:name="com.example.ngdngnhthngminh.ui.settings.SettingsFragment"
+        android:label="@string/menu_settings"
+        tools:layout="@layout/fragment_settings" />
+    
+    <fragment
+        android:id="@+id/nav_device_management"
+        android:name="com.example.ngdngnhthngminh.ui.devicemanagement.DeviceManagementFragment"
+        android:label="@string/menu_device_management"
+        tools:layout="@layout/fragment_device_management" />
+</navigation>
